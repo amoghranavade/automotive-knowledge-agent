@@ -1,0 +1,21 @@
+query,fully_correct,gold_max_price,gold_max_mileage,gold_min_year,gold_body_style,gold_drivetrain,pred_max_price,pred_max_mileage,pred_min_year,pred_body_style,pred_drivetrain
+"Looking for an SUV, budget around $15,000, AWD please.",True,15000,,,suv,AWD,15000,,,suv,AWD
+"I need a sedan under 100k miles for less than $9,000.",True,9000,100000,,sedan,,9000,100000,,sedan,
+"Truck with 4WD, no more than $20,000, 2008 or newer.",True,20000,,2008,truck,4WD,20000,,2008,truck,4WD
+"Cheap reliable sedan, max $7,500.",True,7500,,,sedan,,7500,,,sedan,
+"SUV with under 120,000 miles, my budget is $13,000.",True,13000,120000,,suv,,13000,120000,,suv,
+Find me an AWD SUV under $16k.,True,16000,,,suv,AWD,16000,,,suv,AWD
+"A 2009 or newer sedan for up to $11,000.",True,11000,,2009,sedan,,11000,,2009,sedan,
+"Truck under $18,000 with less than 150k miles.",True,18000,150000,,truck,,18000,150000,,truck,
+"SUV, $14,500 max, under 110,000 miles, FWD.",True,14500,110000,,suv,FWD,14500,110000,,suv,FWD
+"Sedan under 80k mi for $10,000 or less.",True,10000,80000,,sedan,,10000,80000,,sedan,
+"I'd like a 4x4 SUV under $17,000.",True,17000,,,suv,4WD,17000,,,suv,4WD
+Budget of $12k for a fuel-efficient sedan.,True,12000,,,sedan,,12000,,,sedan,
+"SUV between $10,000 and $15,000.",False,15000,,,suv,,10000,,,suv,
+"Looking for a sedan, twenty thousand dollars max.",False,20000,,,sedan,,,,,sedan,
+"Truck, 15k max, 4WD.",False,15000,,,truck,4WD,,,,truck,4WD
+"Family SUV from 2008 on with under 90,000 miles, up to $19,000.",True,19000,90000,2008,suv,,19000,90000,2008,suv,
+"Commuter sedan, at most $8,000 and at most 130,000 miles.",True,8000,130000,,sedan,,8000,130000,,sedan,
+"RWD truck under $16,500.",True,16500,,,truck,RWD,16500,,,truck,RWD
+Show me SUVs with less than 70k miles under $18k.,True,18000,70000,,suv,,18000,70000,,suv,
+"An AWD sedan, 2007 or newer, under $9,500.",True,9500,,2007,sedan,AWD,9500,,2007,sedan,AWD

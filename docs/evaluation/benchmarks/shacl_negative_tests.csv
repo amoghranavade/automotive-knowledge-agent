@@ -1,0 +1,8 @@
+corruption,outcome
+listing price set to 0,rejected by SHACL
+listing mileage set to -5,rejected by SHACL
+listing missing source URL,rejected by SHACL
+listing missing capture time,rejected by SHACL
+car model year set to 1890,rejected by SHACL
+recall missing component,rejected by SHACL
+opinion polarity 'great',rejected by SHACL

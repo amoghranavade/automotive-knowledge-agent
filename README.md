@@ -214,6 +214,8 @@ The current benchmark results, with the A–E ablation, data health, component m
 python scripts/summarize_evaluation.py evaluation/<run-folder>
 ```
 
+The parser robustness, verifier fault-injection and SHACL negative tests from the final report, with their inputs and outputs, are in [`docs/evaluation/benchmarks/`](docs/evaluation/benchmarks/README.md); re-run them with `python scripts/run_extra_benchmarks.py --run evaluation/<run-folder>`.
+
 The script writes only aggregate metrics, request text and car-model IDs. Raw outputs such as `system_results.jsonl` and the judging sheets contain listing links and seller locations, so they stay out of Git.
 
 Run component audits (50-query slot-parser benchmark, 100-link graph audit sheet, SHACL validation, and web-extraction audit):

@@ -1,0 +1,202 @@
+[
+  {
+    "query": "Looking for an SUV, budget around $15,000, AWD please.",
+    "gold": {
+      "max_price": 15000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": "AWD"
+    }
+  },
+  {
+    "query": "I need a sedan under 100k miles for less than $9,000.",
+    "gold": {
+      "max_price": 9000,
+      "max_mileage": 100000,
+      "min_year": null,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "Truck with 4WD, no more than $20,000, 2008 or newer.",
+    "gold": {
+      "max_price": 20000,
+      "max_mileage": null,
+      "min_year": 2008,
+      "body_style": "truck",
+      "drivetrain": "4WD"
+    }
+  },
+  {
+    "query": "Cheap reliable sedan, max $7,500.",
+    "gold": {
+      "max_price": 7500,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "SUV with under 120,000 miles, my budget is $13,000.",
+    "gold": {
+      "max_price": 13000,
+      "max_mileage": 120000,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "Find me an AWD SUV under $16k.",
+    "gold": {
+      "max_price": 16000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": "AWD"
+    }
+  },
+  {
+    "query": "A 2009 or newer sedan for up to $11,000.",
+    "gold": {
+      "max_price": 11000,
+      "max_mileage": null,
+      "min_year": 2009,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "Truck under $18,000 with less than 150k miles.",
+    "gold": {
+      "max_price": 18000,
+      "max_mileage": 150000,
+      "min_year": null,
+      "body_style": "truck",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "SUV, $14,500 max, under 110,000 miles, FWD.",
+    "gold": {
+      "max_price": 14500,
+      "max_mileage": 110000,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": "FWD"
+    }
+  },
+  {
+    "query": "Sedan under 80k mi for $10,000 or less.",
+    "gold": {
+      "max_price": 10000,
+      "max_mileage": 80000,
+      "min_year": null,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "I'd like a 4x4 SUV under $17,000.",
+    "gold": {
+      "max_price": 17000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": "4WD"
+    }
+  },
+  {
+    "query": "Budget of $12k for a fuel-efficient sedan.",
+    "gold": {
+      "max_price": 12000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "SUV between $10,000 and $15,000.",
+    "gold": {
+      "max_price": 15000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "Looking for a sedan, twenty thousand dollars max.",
+    "gold": {
+      "max_price": 20000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "Truck, 15k max, 4WD.",
+    "gold": {
+      "max_price": 15000,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "truck",
+      "drivetrain": "4WD"
+    }
+  },
+  {
+    "query": "Family SUV from 2008 on with under 90,000 miles, up to $19,000.",
+    "gold": {
+      "max_price": 19000,
+      "max_mileage": 90000,
+      "min_year": 2008,
+      "body_style": "suv",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "Commuter sedan, at most $8,000 and at most 130,000 miles.",
+    "gold": {
+      "max_price": 8000,
+      "max_mileage": 130000,
+      "min_year": null,
+      "body_style": "sedan",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "RWD truck under $16,500.",
+    "gold": {
+      "max_price": 16500,
+      "max_mileage": null,
+      "min_year": null,
+      "body_style": "truck",
+      "drivetrain": "RWD"
+    }
+  },
+  {
+    "query": "Show me SUVs with less than 70k miles under $18k.",
+    "gold": {
+      "max_price": 18000,
+      "max_mileage": 70000,
+      "min_year": null,
+      "body_style": "suv",
+      "drivetrain": null
+    }
+  },
+  {
+    "query": "An AWD sedan, 2007 or newer, under $9,500.",
+    "gold": {
+      "max_price": 9500,
+      "max_mileage": null,
+      "min_year": 2007,
+      "body_style": "sedan",
+      "drivetrain": "AWD"
+    }
+  }
+]

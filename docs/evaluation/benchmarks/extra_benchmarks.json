@@ -1,0 +1,98 @@
+{
+  "source_run": "run-rules-v2",
+  "configuration": "C",
+  "parser_robustness": {
+    "cases": 20,
+    "fully_correct": 17,
+    "exact_match_rate": 0.85,
+    "per_slot": {
+      "max_price": {
+        "precision": 0.944,
+        "recall": 0.85,
+        "f1": 0.895
+      },
+      "max_mileage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "min_year": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "body_style": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "drivetrain": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "macro_f1": 0.979
+  },
+  "verifier_fault_injection": {
+    "candidates": 394,
+    "clean_candidates_passed": 394,
+    "faults": {
+      "card price +$1": {
+        "caught": 394,
+        "planted": 394
+      },
+      "card mileage +1 mi": {
+        "caught": 394,
+        "planted": 394
+      },
+      "card star rating +0.5": {
+        "caught": 364,
+        "planted": 364
+      },
+      "card recall count +1": {
+        "caught": 394,
+        "planted": 394
+      },
+      "claim with no citation": {
+        "caught": 394,
+        "planted": 394
+      },
+      "claim citing an unknown record": {
+        "caught": 394,
+        "planted": 394
+      },
+      "claim states a wrong price": {
+        "caught": 394,
+        "planted": 394
+      },
+      "claim states a wrong mileage": {
+        "caught": 394,
+        "planted": 394
+      },
+      "claim states a wrong star rating": {
+        "caught": 394,
+        "planted": 394
+      },
+      "sibling-year review used in score": {
+        "caught": 292,
+        "planted": 292
+      }
+    },
+    "total_caught": 3808,
+    "total_planted": 3808
+  },
+  "shacl_negative_tests": {
+    "clean_subset_conforms": true,
+    "corruptions": {
+      "listing price set to 0": "rejected by SHACL",
+      "listing mileage set to -5": "rejected by SHACL",
+      "listing missing source URL": "rejected by SHACL",
+      "listing missing capture time": "rejected by SHACL",
+      "car model year set to 1890": "rejected by SHACL",
+      "recall missing component": "rejected by SHACL",
+      "opinion polarity 'great'": "rejected by SHACL"
+    },
+    "rejected": 7
+  }
+}
